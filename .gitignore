@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+env/
+venv/
+ENV/
+/.env
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Coverage and reports
+coverage/
+lcov.info
+
+# Other
+*.log
+*.sqlite3
+.pytest_cache/
+/.venv
